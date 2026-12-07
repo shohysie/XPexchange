@@ -1,7 +1,7 @@
 BACKUP ~XPexchange/backup~
 AUTHOR ~shohy@126.com~
 
-VERSION ~v1.6~
+VERSION ~v1.7~
 AUTO_EVAL_STRINGS
 
 README ~%MOD_FOLDER%/README.%LANGUAGE%.txt~

@@ -1,17 +1,17 @@
 //如果已经安装EEex，检测有没有自定义函数
 
+OUTER_SET howtodoeeex = 0
 ACTION_IF RESOURCE_CONTAINS ~ACTION.IDS~ ~EEex_LuaAction~ THEN BEGIN
 	OUTER_WHILE NOT(IS_AN_INT %howtodoeeex%) || (%howtodoeeex% > 2) || (%howtodoeeex% < 1) BEGIN
 		PRINT @10000	//检测到EEex存在。若安装适配EEex的特殊模块，可实现更多效果如副手多攻击一次，但不保证兼容性。输入1安装特殊模块，输入2正常安装：
 		ACTION_READLN  howtodoeeex
-PRINT ~howtodoeeex0=%howtodoeeex%~
 	END
 END ELSE BEGIN
 	OUTER_SET howtodoeeex = 2
 END
 
+//如果已经安装EEex，检测有没有自定义函数
 ACTION_IF howtodoeeex == 1 THEN BEGIN
-PRINT ~howtodoeeex1=%howtodoeeex%~
 	ACTION_IF FILE_EXISTS_IN_GAME ~M_Stick.lua~ THEN BEGIN	//已经安装了StickLuaFunctions？
 		ACTION_IF NOT ((RESOURCE_CONTAINS ~M_Stick.lua~ ~ST_GetCurrentWeapon~) && (RESOURCE_CONTAINS ~M_Stick.lua~ ~ST_MockAttack~)) THEN BEGIN	//没有必须函数，可能是低版本或其它函数
 			COPY_EXISTING ~M_Stick.lua~ ~override~
@@ -81,4 +81,4 @@ PRINT ~howtodoeeex1=%howtodoeeex%~
 END ELSE BEGIN
 	OUTER_SPRINT DLGNAME ~ADD0~
 END
-PRINT ~DLGNAME=%DLGNAME%~
+//PRINT ~DLGNAME=%DLGNAME%~

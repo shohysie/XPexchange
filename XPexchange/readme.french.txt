@@ -213,6 +213,9 @@ Options supplémentaires avec EEex :
 
 ///////////////////////////Version historique/////////////////////////////
 
+v1.7
+Mieux adapté à EEex.
+
 v1.6
 Ajout d'options de compatibilité EEex, offrant des capacités plus intéressantes.
 Ajustement des besoins en expérience pour quelques options.

@@ -213,6 +213,9 @@ Additional options with EEex:
 
 ////////////////////////////Version History/////////////////////////////
 
+v1.7
+Adapted to new version of EEex.
+
 v1.6
 Added EEex compatibility options, providing more interesting abilities.
 Adjusted the experience point requirements for a few options.
